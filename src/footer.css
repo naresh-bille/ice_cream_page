@@ -1,0 +1,29 @@
+
+
+.footer{
+    background-color: magenta;
+     width: 100%;
+     height: auto;
+}
+.box{
+   
+    height: 30px;
+    width: 30px;
+    border: 2px solid black;
+   border-radius: 5px;
+    margin-bottom: 20px;
+    text-align: center;
+    background-color: white;
+    margin-top: 15px;
+}
+.icons{
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    
+ 
+}
+i{
+    color: red;
+  
+}
